@@ -1,0 +1,23 @@
+# Model builders reproduce these artifacts locally
+*.slx
+*.slxc
+*.mdl
+*.mat
+*.asv
+*.m~
+*.mex*
+*.log
+*.bak
+*.autosave
+slprj/
+*_grt_rtw/
+codegen/
+stages/*/tp*/
+stages/*/Results*/
+stages/*/reference/
+__pycache__/
+.vscode/
+.idea/
+.env*
+.DS_Store
+Thumbs.db
